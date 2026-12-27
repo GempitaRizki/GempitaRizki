@@ -1,6 +1,6 @@
-<div align="center">
-  <img src="./assets/gempitarizki.jpg" alt="Gempita Rizki" width="100%"/>
-</div>
+### Hi there 👋
+
+![](https://komarev.com/ghpvc/?username=GempitaRizki&color=brightgreen)
 
 <p align="center">
   <a href="https://github.com/GempitaRizki?tab=repositories"><img src="https://img.shields.io/badge/ALL%20REPOSITORIES-111111?style=for-the-badge&logo=github&logoColor=ffffff" alt="All repositories"/></a>
